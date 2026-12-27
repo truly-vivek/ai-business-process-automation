@@ -100,3 +100,16 @@ See `.env.example`. SQLite is used by default for a simple local setup. Set `DAT
 ## License
 
 MIT
+
+
+## Operational analytics dashboard
+
+A companion Streamlit dashboard is available in [`analytics-dashboard/`](analytics-dashboard/README.md). It visualises request volume, completion rate, SLA attainment, resolution time and team/category performance using a clearly labelled synthetic dataset.
+
+Run it independently:
+
+```bash
+cd analytics-dashboard
+pip install -r requirements.txt
+streamlit run app.py
+```
